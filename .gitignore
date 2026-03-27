@@ -1,0 +1,33 @@
+# ESP-IDF build output
+build/
+sdkconfig.old
+managed_components/
+
+# Generated audio files
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+*.swp
+
+# Tool metadata
+.claude/
+.superpowers/
+
+# Credentials — never commit
+wifi_credentials.h
+
+# Test harness runtime output
+hist.json
+history.json
+history_full.json
+snapshot.json
+sweep_report.txt
+
+# Misc
+*.zip
